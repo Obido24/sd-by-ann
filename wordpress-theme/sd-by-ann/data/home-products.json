@@ -1,0 +1,168 @@
+[
+  {
+    "number": 1,
+    "name": "Cape Dress",
+    "slug": "cape-dress",
+    "price": 50000,
+    "type": "Dress/Gown",
+    "colours": [
+      "Brown",
+      "White",
+      "Blue",
+      "Red",
+      "Black",
+      "Beige"
+    ],
+    "primary": "products/01-cape-dress/web/02-cape-dress-brown-folded-flatlay.webp",
+    "model": "products/01-cape-dress/web/05-cape-dress-brown-original-model-enhanced.webp"
+  },
+  {
+    "number": 2,
+    "name": "Sky Blue Dress",
+    "slug": "sky-blue-dress",
+    "price": 45000,
+    "type": "Dress/Gown",
+    "colours": [
+      "Sky Blue",
+      "Red",
+      "White"
+    ],
+    "primary": "products/02-sky-blue-dress/web/02-sky-blue-dress-premium-flatlay.webp",
+    "model": "products/02-sky-blue-dress/web/05-sky-blue-dress-original-model-enhanced.webp"
+  },
+  {
+    "number": 3,
+    "name": "Green Dress with Flay",
+    "slug": "green-dress-with-flay",
+    "price": 45000,
+    "type": "Dress/Gown",
+    "colours": [
+      "Green",
+      "Black",
+      "Red",
+      "Off-white",
+      "Burnt Orange"
+    ],
+    "primary": "products/03-green-dress-with-flay/web/02-green-dress-with-flay-premium-flatlay.webp",
+    "model": "products/03-green-dress-with-flay/web/05-green-dress-with-flay-original-model-enhanced.webp"
+  },
+  {
+    "number": 4,
+    "name": "Onion Color Dress",
+    "slug": "onion-color-dress",
+    "price": 45000,
+    "type": "Dress/Gown",
+    "colours": [
+      "Onion",
+      "Black",
+      "Red",
+      "White"
+    ],
+    "primary": "products/04-onion-color-dress/web/02-onion-color-dress-premium-flatlay.webp",
+    "model": "products/04-onion-color-dress/web/05-onion-color-dress-original-model-enhanced.webp"
+  },
+  {
+    "number": 5,
+    "name": "Beige and Brown Set",
+    "slug": "beige-and-brown-set",
+    "price": 65000,
+    "type": "Set",
+    "colours": [
+      "Beige/Brown"
+    ],
+    "primary": "products/05-beige-and-brown-set/web/02-beige-and-brown-set-premium-flatlay.webp",
+    "model": "products/05-beige-and-brown-set/web/05-beige-and-brown-set-original-model-enhanced.webp"
+  },
+  {
+    "number": 6,
+    "name": "Black Dress",
+    "slug": "black-dress",
+    "price": 43000,
+    "type": "Dress/Gown",
+    "colours": [
+      "Black"
+    ],
+    "primary": "products/06-black-dress/web/02-black-dress-premium-flatlay.webp",
+    "model": "products/06-black-dress/web/05-black-dress-original-model-enhanced.webp"
+  },
+  {
+    "number": 7,
+    "name": "Blue Stripe Blazer Set",
+    "slug": "blue-stripe-blazer-set",
+    "price": 67000,
+    "type": "Blazer Set",
+    "colours": [
+      "Blue/Navy Stripe"
+    ],
+    "primary": "products/07-blue-stripe-blazer-set/web/02-blue-stripe-blazer-set-premium-flatlay.webp",
+    "model": "products/07-blue-stripe-blazer-set/web/05-blue-stripe-blazer-set-original-model-enhanced.webp"
+  },
+  {
+    "number": 10,
+    "name": "Margenta Set",
+    "slug": "margenta-set",
+    "price": 70000,
+    "type": "Set",
+    "colours": [
+      "Margenta",
+      "Red",
+      "Black",
+      "Brown",
+      "Navy Blue",
+      "Burgundy",
+      "Beige"
+    ],
+    "primary": "products/10-margenta-set/web/02-margenta-set-premium-flatlay.webp",
+    "model": "products/10-margenta-set/web/05-margenta-set-original-model-enhanced.webp"
+  },
+  {
+    "number": 11,
+    "name": "Navy Blue Tweed Button Dress",
+    "slug": "navy-blue-tweed-button-dress",
+    "price": 48000,
+    "type": "Dress/Gown",
+    "colours": [
+      "Navy Blue"
+    ],
+    "primary": "products/11-navy-blue-tweed-button-dress/web/02-navy-blue-tweed-button-dress-premium-flatlay.webp",
+    "model": "products/11-navy-blue-tweed-button-dress/web/05-navy-blue-tweed-button-dress-original-model-enhanced.webp"
+  },
+  {
+    "number": 13,
+    "name": "Polkadot Cape",
+    "slug": "polkadot-cape",
+    "price": 50000,
+    "type": "Cape",
+    "colours": [
+      "Black/White Polkadot"
+    ],
+    "primary": "products/13-polkadot-cape/web/02-polkadot-cape-premium-flatlay.webp",
+    "model": "products/13-polkadot-cape/web/05-polkadot-cape-original-model-enhanced.webp"
+  },
+  {
+    "number": 15,
+    "name": "Wine Color Pinafore",
+    "slug": "wine-color-pinafore",
+    "price": 42000,
+    "type": "Pinafore",
+    "colours": [
+      "Wine",
+      "Black",
+      "Navy Blue"
+    ],
+    "primary": "products/15-wine-color-pinafore/web/02-wine-color-pinafore-premium-flatlay.webp",
+    "model": "products/15-wine-color-pinafore/web/05-wine-color-pinafore-original-model-enhanced.webp"
+  },
+  {
+    "number": 16,
+    "name": "White Cotton Shirt",
+    "slug": "white-cotton-shirt",
+    "price": 18000,
+    "type": "Shirt",
+    "colours": [
+      "White"
+    ],
+    "primary": "products/16-white-cotton-shirt/web/02-white-cotton-shirt-premium-flatlay.webp",
+    "model": "products/16-white-cotton-shirt/web/05-white-cotton-shirt-original-model-enhanced.webp"
+  }
+]

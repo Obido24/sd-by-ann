@@ -1,0 +1,28 @@
+/* Progressive enhancement: elements remain visible until motion.js initializes. */
+:root{--motion-fast:180ms;--motion-normal:300ms;--motion-reveal:620ms;--motion-ease:cubic-bezier(.2,.7,.25,1)}
+.motion-enabled .motion-enter:not(.motion-visible){opacity:0;transform:translate3d(0,18px,0)}
+.motion-enabled.motion-ready .motion-enter{transition:opacity var(--motion-reveal) var(--motion-ease),transform var(--motion-reveal) var(--motion-ease);transition-delay:var(--motion-delay,0ms)}
+.motion-enabled .motion-visible{opacity:1;transform:none}
+.motion-enabled .hero__content.motion-enter:not(.motion-visible){transform:translate3d(0,16px,0)}
+.motion-enabled.motion-ready body.home .hero__media img{animation:sdbyann-hero-settle 900ms var(--motion-ease) both}
+@keyframes sdbyann-hero-settle{from{opacity:.88;transform:scale(1.028)}to{opacity:1;transform:scale(1)}}
+.motion-enabled.motion-ready .hero__content.motion-visible > *{animation:sdbyann-hero-copy 580ms var(--motion-ease) both}
+@keyframes sdbyann-hero-copy{from{opacity:0;transform:translate3d(0,12px,0)}to{opacity:1;transform:none}}
+.motion-enabled .hero__content.motion-visible > :nth-child(2){animation-delay:75ms}
+.motion-enabled .hero__content.motion-visible > :nth-child(3){animation-delay:150ms}
+.motion-enabled .hero__content.motion-visible > :nth-child(4){animation-delay:225ms}
+.motion-enabled .sd-shop .product-card img,.motion-enabled .product-grid .product-card img{transition:opacity var(--motion-normal) var(--motion-ease),transform var(--motion-normal) var(--motion-ease)}
+@media(hover:hover) and (pointer:fine){.motion-enabled .sd-shop .product-card:hover img:first-child,.motion-enabled .product-grid .product-card:hover img:first-child{transform:scale(1.018)}}
+.panel{transition:transform var(--motion-normal) var(--motion-ease)}
+.icon-button,.nav__links a,.text-link,.site-footer a{transition:color var(--motion-fast) ease,background-color var(--motion-fast) ease}
+.button,.wp-block-button__link,input[type=submit]{transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,color var(--motion-fast) ease,transform var(--motion-fast) ease}
+.button:active,.wp-block-button__link:active,input[type=submit]:active{transform:translateY(1px)}
+.sd-product .choice,.sd-product .thumb,.sd-product .gallery-nav button,.sd-product .qty button,.sd-product .single_add_to_cart_button{transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,color var(--motion-fast) ease,box-shadow var(--motion-fast) ease,transform var(--motion-fast) ease}
+.sd-product .choice:active,.sd-product .gallery-nav button:active,.sd-product .qty button:active,.sd-product .single_add_to_cart_button:active:not(:disabled){transform:scale(.985)}
+.sd-product .thumb:hover,.sd-product .gallery-nav button:hover,.sd-product .qty button:hover{border-color:var(--color-wine);color:var(--color-wine)}
+.sd-product .main-image img{transition:opacity var(--motion-fast) ease,transform var(--motion-fast) ease}
+.sd-product .main-image.is-switching img{opacity:.76;transform:scale(.995)}
+.sd-contact .field :is(input,select,textarea),.sd-product #review_form :is(input,textarea,select),.sd-checkout-page .wc-block-components-text-input input,.sd-checkout-page .wc-block-components-combobox-control input,.sd-checkout-page .wc-block-components-textarea{transition:border-color var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
+.sd-cart-page .wc-block-components-quantity-selector__button,.sd-cart-page .wc-block-cart__submit-button,.sd-checkout-page .wc-block-components-checkout-place-order-button{transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,color var(--motion-fast) ease}
+@media(max-width:600px){.motion-enabled .motion-enter:not(.motion-visible){transform:translate3d(0,12px,0)}.motion-enabled.motion-ready body.home .hero__media img{animation-duration:720ms}}
+@media(prefers-reduced-motion:reduce){.motion-enabled .motion-enter,.motion-enabled .motion-enter:not(.motion-visible),.motion-enabled .hero__content.motion-visible > *,.motion-enabled .sd-shop .product-card img,.motion-enabled .product-grid .product-card img{opacity:1;transform:none;transition:none;transition-delay:0ms;animation:none!important}.motion-enabled body.home .hero__media img{animation:none;transform:none}.panel,.icon-button,.nav__links a,.text-link,.site-footer a,.button,.wp-block-button__link,input[type=submit],.sd-product .choice,.sd-product .thumb,.sd-product .gallery-nav button,.sd-product .qty button,.sd-product .single_add_to_cart_button,.sd-product .main-image img,.sd-contact .field :is(input,select,textarea),.sd-product #review_form :is(input,textarea,select),.sd-checkout-page .wc-block-components-text-input input,.sd-checkout-page .wc-block-components-combobox-control input,.sd-checkout-page .wc-block-components-textarea,.sd-cart-page .wc-block-components-quantity-selector__button,.sd-cart-page .wc-block-cart__submit-button,.sd-checkout-page .wc-block-components-checkout-place-order-button{transition:none!important;animation:none!important;transform:none!important}}

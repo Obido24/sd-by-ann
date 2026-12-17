@@ -1,0 +1,12 @@
+.content-page__inner article{max-width:var(--reading-width);margin-inline:auto}
+.content-page h1{margin:0 0 clamp(28px,4vw,48px);padding-bottom:22px;border-bottom:1px solid var(--color-border)}
+.content-page .entry-content{color:var(--color-ink-soft);font-size:1rem;line-height:1.78}
+.content-page .entry-content .policy-lead{margin:0 0 2.2rem;color:var(--color-ink);font-size:clamp(1.1rem,1.6vw,1.28rem);line-height:1.65}
+.content-page .entry-content h2{margin:2.5rem 0 .8rem;color:var(--color-ink);font-size:clamp(1.45rem,2.3vw,1.85rem);line-height:1.25}
+.content-page .entry-content h3{margin:1.8rem 0 .65rem;color:var(--color-ink);font-size:1.18rem}
+.content-page .entry-content p,.content-page .entry-content ul,.content-page .entry-content ol{margin:0 0 1.25rem}
+.content-page .entry-content li+li{margin-top:.45rem}
+.content-page .entry-content a{color:var(--color-wine);text-decoration:underline;text-underline-offset:3px}
+.content-page .entry-content a:hover{color:var(--color-rose)}
+.content-page .entry-content address{font-style:normal;line-height:1.8}
+@media(max-width:600px){.content-page h1{margin-bottom:25px;padding-bottom:18px}.content-page .entry-content h2{margin-top:2rem}}

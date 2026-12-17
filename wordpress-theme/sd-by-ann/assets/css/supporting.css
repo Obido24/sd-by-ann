@@ -1,0 +1,42 @@
+/* Stage 1 supporting-page compositions inside the approved WordPress shell. */
+.sd-supporting .page-hero{padding:clamp(43px,3.8vw,57px) 0 clamp(39px,3.5vw,52px);background:var(--color-paper)}
+.sd-supporting .page-hero .eyebrow{margin:0 0 11px}
+.sd-supporting .page-hero h1{font-size:var(--type-page);line-height:1.02}
+.sd-supporting .page-hero .lead{max-width:570px;margin:13px 0 0;color:var(--color-ink-soft);font-size:clamp(1.12rem,1.5vw,1.25rem);line-height:1.55}
+.sd-supporting .section{padding-block:clamp(64px,6.1vw,88px)}
+.sd-supporting .section--tint{background:var(--color-paper)}
+.sd-supporting h2{font-size:clamp(2.2rem,3.25vw,3.45rem);line-height:1.11}
+.sd-supporting .text-link{display:inline-block;border-bottom:1px solid currentColor;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.sd-story .story-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:center;width:min(1160px,calc(100% - var(--gutter)*2))}
+.sd-story .story-grid>img{display:block;width:100%;min-height:560px;max-height:700px;object-fit:cover;object-position:center 18%}
+.sd-story .story-copy{max-width:560px}
+.sd-story .story-copy .eyebrow,.sd-story .story-detail .eyebrow{margin:0 0 9px}
+.sd-story .story-copy p:not(.eyebrow),.sd-story .story-detail p:not(.eyebrow){max-width:600px;color:var(--color-ink-soft);line-height:1.7}
+.sd-story .story-copy h2,.sd-story .story-detail h2{margin:0 0 15px}
+.sd-story .story-copy .button{margin-top:14px}
+.sd-story .story-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:clamp(40px,6vw,90px);align-items:center}
+.sd-story .story-detail>div{max-width:600px}
+.sd-story .story-detail img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%}
+.sd-story .story-detail .text-link{margin-top:14px}
+.sd-contact .section{padding-block:clamp(48px,4.8vw,72px)}
+.sd-contact .contact-grid{display:grid;grid-template-columns:minmax(250px,.8fr) minmax(0,1.2fr);gap:clamp(48px,6vw,90px);align-items:start}
+.sd-contact .contact-information section+section{margin-top:46px;padding-top:33px;border-top:1px solid var(--color-border)}
+.sd-contact .contact-information h2,.sd-contact .contact-form-shell h2{margin:0 0 17px;font-size:clamp(1.7rem,2.5vw,2.3rem)}
+.sd-contact .contact-information .eyebrow,.sd-contact .contact-form-shell .eyebrow{margin:0 0 9px}
+.sd-contact .contact-information address{font-style:normal;line-height:1.7;color:var(--color-ink-soft)}
+.sd-contact .contact-list{margin:0;padding:0;list-style:none}
+.sd-contact .contact-list li{display:flex;justify-content:space-between;gap:16px;max-width:390px;padding:12px 0;border-bottom:1px solid var(--color-border);font-size:.88rem}
+.sd-contact .contact-list li a{text-decoration:underline;text-underline-offset:3px}
+.sd-contact .contact-form-shell>p:not(.eyebrow){margin:0 0 22px;color:var(--color-ink-soft);font-size:.9rem}
+.sd-contact .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 17px;max-width:100%}
+.sd-contact .field{display:grid;gap:8px}
+.sd-contact .field--full{grid-column:1/-1}
+.sd-contact .field label{font-size:.7rem;font-weight:600;letter-spacing:.105em;text-transform:uppercase}
+.sd-contact .field label span{color:var(--color-wine)}
+.sd-contact .field input,.sd-contact .field select,.sd-contact .field textarea{width:100%;min-height:51px;border-color:#c9c0ba;padding:12px 14px;font-size:.94rem}
+.sd-contact .field textarea{min-height:144px;line-height:1.55}
+.sd-contact .field .button{justify-self:start;min-width:174px}
+.sd-contact .status-message{margin:2px 0 0;color:var(--color-wine);font-size:.88rem;font-weight:600}
+.sd-contact .status-message:empty{display:none}
+@media(max-width:768px){.sd-story .story-grid,.sd-story .story-detail,.sd-contact .contact-grid{grid-template-columns:1fr}.sd-story .story-grid>img{min-height:480px}.sd-story .story-detail img{max-height:680px}.sd-contact .contact-grid{gap:54px}}
+@media(max-width:600px){.sd-story .story-grid>img{min-height:420px}.sd-story .story-detail img{max-height:560px}.sd-contact .contact-grid{gap:42px}.sd-contact .field .button{justify-self:stretch}.sd-supporting .section{padding-block:55px}}
